@@ -1,0 +1,1169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trainer Academy - FitForge Elite</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+</head>
+<body class="bg-background text-text-primary">
+    <!-- Navigation Header -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-subtle border-b border-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <svg class="w-10 h-10 text-primary" viewBox="0 0 40 40" fill="currentColor">
+                        <path d="M20 4L36 12v16L20 36L4 28V12L20 4z"/>
+                        <path d="M20 8L8 14v12l12 8 12-8V14L20 8z" fill="white"/>
+                        <circle cx="20" cy="20" r="6" fill="currentColor"/>
+                    </svg>
+                    <span class="ml-3 text-xl font-bold text-gradient-primary">FitForge Elite</span>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="adaptive_homepage.html" class="text-text-secondary hover:text-primary transition-fast">Home</a>
+                    <a href="programs_universe.html" class="text-text-secondary hover:text-primary transition-fast">Programs</a>
+                    <a href="trainer_academy.html" class="text-primary font-semibold">Trainers</a>
+                    <a href="360_virtual_experience.html" class="text-text-secondary hover:text-primary transition-fast">Virtual Tour</a>
+                    <a href="challenge_arena.html" class="text-text-secondary hover:text-primary transition-fast">Challenges</a>
+                    <a href="member_dashboard.html" class="text-text-secondary hover:text-primary transition-fast">Dashboard</a>
+                </div>
+
+                <!-- Theme Toggle & CTA -->
+                <div class="flex items-center space-x-4">
+                    <button id="themeToggle" class="p-2 rounded-lg bg-secondary-100 hover:bg-secondary-200 transition-fast">
+                        <svg class="w-5 h-5 text-secondary-700" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M10 2L13.09 8.26L20 9L14 14.74L15.18 21.02L10 17.77L4.82 21.02L6 14.74L0 9L6.91 8.26L10 2Z"/>
+                        </svg>
+                    </button>
+                    <button class="btn-primary">Join Now</button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden p-2" id="mobileMenuBtn">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="md:hidden hidden bg-surface border-t border-border">
+            <div class="px-4 py-2 space-y-2">
+                <a href="adaptive_homepage.html" class="block py-2 text-text-secondary">Home</a>
+                <a href="programs_universe.html" class="block py-2 text-text-secondary">Programs</a>
+                <a href="trainer_academy.html" class="block py-2 text-primary font-semibold">Trainers</a>
+                <a href="360_virtual_experience.html" class="block py-2 text-text-secondary">Virtual Tour</a>
+                <a href="challenge_arena.html" class="block py-2 text-text-secondary">Challenges</a>
+                <a href="member_dashboard.html" class="block py-2 text-text-secondary">Dashboard</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-20 pb-16 bg-gradient-to-br from-primary-50 to-accent-50 overflow-hidden">
+        <div class="absolute inset-0 hero-pattern"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-5xl md:text-6xl font-extrabold mb-6 animate-fade-in-up">
+                Meet Your <span class="text-gradient-primary">Elite Trainers</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-text-secondary mb-12 max-w-4xl mx-auto animate-fade-in-up" style="animation-delay: 0.2s;">
+                World-class certified experts who've transformed thousands of lives. Find your perfect training match.
+            </p>
+
+            <!-- Quick Stats -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-12">
+                <div class="animate-scale-in">
+                    <div class="text-4xl font-bold text-primary mb-2">15+</div>
+                    <p class="text-text-secondary">Elite Trainers</p>
+                </div>
+                <div class="animate-scale-in" style="animation-delay: 0.1s;">
+                    <div class="text-4xl font-bold text-accent mb-2">97%</div>
+                    <p class="text-text-secondary">Success Rate</p>
+                </div>
+                <div class="animate-scale-in" style="animation-delay: 0.2s;">
+                    <div class="text-4xl font-bold text-secondary mb-2">5,000+</div>
+                    <p class="text-text-secondary">Transformations</p>
+                </div>
+                <div class="animate-scale-in" style="animation-delay: 0.3s;">
+                    <div class="text-4xl font-bold text-success mb-2">24/7</div>
+                    <p class="text-text-secondary">Support</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meet Your Match Quiz -->
+    <section class="py-16 bg-surface">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold mb-6">Find Your Perfect Match</h2>
+            <p class="text-xl text-text-secondary mb-8">Take our smart quiz to get matched with trainers who align with your goals and personality</p>
+            
+            <div class="card max-w-2xl mx-auto">
+                <div class="mb-6">
+                    <h3 class="text-2xl font-semibold mb-4">What's your primary fitness goal?</h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <button class="quiz-option p-4 border-2 border-border rounded-lg hover:border-primary transition-fast" data-goal="strength">
+                            <div class="text-3xl mb-2">💪</div>
+                            <div class="font-semibold">Build Strength</div>
+                        </button>
+                        <button class="quiz-option p-4 border-2 border-border rounded-lg hover:border-primary transition-fast" data-goal="weight-loss">
+                            <div class="text-3xl mb-2">🔥</div>
+                            <div class="font-semibold">Lose Weight</div>
+                        </button>
+                        <button class="quiz-option p-4 border-2 border-border rounded-lg hover:border-primary transition-fast" data-goal="mobility">
+                            <div class="text-3xl mb-2">🧘</div>
+                            <div class="font-semibold">Improve Mobility</div>
+                        </button>
+                        <button class="quiz-option p-4 border-2 border-border rounded-lg hover:border-primary transition-fast" data-goal="competition">
+                            <div class="text-3xl mb-2">🏆</div>
+                            <div class="font-semibold">Competition Prep</div>
+                        </button>
+                    </div>
+                </div>
+                <button class="btn-primary text-lg px-8 py-4" onclick="startQuiz()">Start Full Quiz</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainer Specializations Filter -->
+    <section class="py-16 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold mb-6">Browse by Specialization</h2>
+                <p class="text-xl text-text-secondary">Find trainers who excel in your area of focus</p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="flex flex-wrap justify-center gap-4 mb-12">
+                <button class="filter-btn active bg-primary text-white px-6 py-3 rounded-full font-semibold transition-fast" data-filter="all">
+                    All Trainers
+                </button>
+                <button class="filter-btn bg-surface border border-border px-6 py-3 rounded-full font-semibold hover:border-primary transition-fast" data-filter="strength">
+                    💪 Strength Coaching
+                </button>
+                <button class="filter-btn bg-surface border border-border px-6 py-3 rounded-full font-semibold hover:border-primary transition-fast" data-filter="nutrition">
+                    🥗 Nutrition Guidance
+                </button>
+                <button class="filter-btn bg-surface border border-border px-6 py-3 rounded-full font-semibold hover:border-primary transition-fast" data-filter="recovery">
+                    🏥 Injury Recovery
+                </button>
+                <button class="filter-btn bg-surface border border-border px-6 py-3 rounded-full font-semibold hover:border-primary transition-fast" data-filter="competition">
+                    🏆 Competition Prep
+                </button>
+                <button class="filter-btn bg-surface border border-border px-6 py-3 rounded-full font-semibold hover:border-primary transition-fast" data-filter="lifestyle">
+                    ✨ Lifestyle Transform
+                </button>
+            </div>
+
+            <!-- Trainer Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="trainerGrid">
+                <!-- Trainer 1 - Marcus Thompson -->
+                <div class="trainer-card group" data-specialization="strength competition">
+                    <div class="card hover:shadow-achievement transition-all duration-600 hover:-translate-y-2">
+                        <!-- Video Thumbnail -->
+                        <div class="relative mb-6 overflow-hidden rounded-lg">
+                            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=2940&auto=format&fit=crop" alt="Marcus Thompson" class="w-full h-64 object-cover transition-transform duration-600 group-hover:scale-110" onerror="this.src='https://images.pexels.com/photos/1552242/pexels-photo-1552242.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                            <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                                <button class="bg-white rounded-full p-4 hover:scale-110 transition-transform" onclick="playTrainerVideo('marcus')">
+                                    <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                            <!-- Success Rate Badge -->
+                            <div class="absolute top-4 right-4 bg-primary text-white px-3 py-1 rounded-full text-sm font-semibold">
+                                98% Success Rate
+                            </div>
+                            <!-- Availability Status -->
+                            <div class="absolute top-4 left-4 bg-success text-white px-3 py-1 rounded-full text-sm font-semibold flex items-center">
+                                <div class="w-2 h-2 bg-white rounded-full mr-2 animate-pulse"></div>
+                                Available Today
+                            </div>
+                        </div>
+
+                        <!-- Trainer Info -->
+                        <div class="mb-4">
+                            <h3 class="text-2xl font-bold mb-2">Marcus Thompson</h3>
+                            <p class="text-primary font-semibold mb-3">Strength & Competition Coach</p>
+                            
+                            <!-- Specialization Badges -->
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-primary-100 text-primary px-3 py-1 rounded-full text-sm">💪 Strength</span>
+                                <span class="bg-accent-100 text-accent px-3 py-1 rounded-full text-sm">🏆 Competition</span>
+                            </div>
+
+                            <!-- Certifications -->
+                            <div class="mb-4">
+                                <h4 class="font-semibold mb-2">Certifications</h4>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-secondary-100 text-secondary px-2 py-1 rounded text-xs">NASM-CPT</span>
+                                    <span class="bg-secondary-100 text-secondary px-2 py-1 rounded text-xs">CSCS</span>
+                                    <span class="bg-secondary-100 text-secondary px-2 py-1 rounded text-xs">Olympic Lifting</span>
+                                </div>
+                            </div>
+
+                            <!-- Stats -->
+                            <div class="grid grid-cols-2 gap-4 mb-4 text-center">
+                                <div>
+                                    <div class="text-2xl font-bold text-primary">500+</div>
+                                    <div class="text-sm text-text-secondary">Transformations</div>
+                                </div>
+                                <div>
+                                    <div class="text-2xl font-bold text-accent">15</div>
+                                    <div class="text-sm text-text-secondary">Years Experience</div>
+                                </div>
+                            </div>
+
+                            <!-- Rating -->
+                            <div class="flex items-center mb-4">
+                                <div class="flex text-warning mr-2">
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                </div>
+                                <span class="font-semibold">4.9</span>
+                                <span class="text-text-secondary ml-1">(127 reviews)</span>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="flex gap-3">
+                            <button class="btn-primary flex-1" onclick="bookTrainer('marcus')">Book Session</button>
+                            <button class="btn-secondary px-4" onclick="viewProfile('marcus')">View Profile</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trainer 2 - Jessica Chen -->
+                <div class="trainer-card group" data-specialization="nutrition lifestyle">
+                    <div class="card hover:shadow-achievement transition-all duration-600 hover:-translate-y-2">
+                        <!-- Video Thumbnail -->
+                        <div class="relative mb-6 overflow-hidden rounded-lg">
+                            <img src="https://images.pexels.com/photos/3768916/pexels-photo-3768916.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Jessica Chen" class="w-full h-64 object-cover transition-transform duration-600 group-hover:scale-110" onerror="this.src='https://images.unsplash.com/photo-1594736797933-d0401ba2fe65?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                            <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                                <button class="bg-white rounded-full p-4 hover:scale-110 transition-transform" onclick="playTrainerVideo('jessica')">
+                                    <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                            <!-- Success Rate Badge -->
+                            <div class="absolute top-4 right-4 bg-accent text-white px-3 py-1 rounded-full text-sm font-semibold">
+                                95% Success Rate
+                            </div>
+                            <!-- Availability Status -->
+                            <div class="absolute top-4 left-4 bg-warning text-white px-3 py-1 rounded-full text-sm font-semibold flex items-center">
+                                <div class="w-2 h-2 bg-white rounded-full mr-2"></div>
+                                Next Available: 2PM
+                            </div>
+                        </div>
+
+                        <!-- Trainer Info -->
+                        <div class="mb-4">
+                            <h3 class="text-2xl font-bold mb-2">Jessica Chen</h3>
+                            <p class="text-accent font-semibold mb-3">HIIT & Nutrition Specialist</p>
+                            
+                            <!-- Specialization Badges -->
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-accent-100 text-accent px-3 py-1 rounded-full text-sm">🥗 Nutrition</span>
+                                <span class="bg-success-100 text-success px-3 py-1 rounded-full text-sm">✨ Lifestyle</span>
+                            </div>
+
+                            <!-- Certifications -->
+                            <div class="mb-4">
+                                <h4 class="font-semibold mb-2">Certifications</h4>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-secondary-100 text-secondary px-2 py-1 rounded text-xs">ACE-CPT</span>
+                                    <span class="bg-secondary-100 text-secondary px-2 py-1 rounded text-xs">Nutrition Coach</span>
+                                    <span class="bg-secondary-100 text-secondary px-2 py-1 rounded text-xs">HIIT Specialist</span>
+                                </div>
+                            </div>
+
+                            <!-- Stats -->
+                            <div class="grid grid-cols-2 gap-4 mb-4 text-center">
+                                <div>
+                                    <div class="text-2xl font-bold text-accent">350+</div>
+                                    <div class="text-sm text-text-secondary">Transformations</div>
+                                </div>
+                                <div>
+                                    <div class="text-2xl font-bold text-success">12</div>
+                                    <div class="text-sm text-text-secondary">Years Experience</div>
+                                </div>
+                            </div>
+
+                            <!-- Rating -->
+                            <div class="flex items-center mb-4">
+                                <div class="flex text-warning mr-2">
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                </div>
+                                <span class="font-semibold">4.8</span>
+                                <span class="text-text-secondary ml-1">(94 reviews)</span>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="flex gap-3">
+                            <button class="btn-primary flex-1" onclick="bookTrainer('jessica')">Book Session</button>
+                            <button class="btn-secondary px-4" onclick="viewProfile('jessica')">View Profile</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trainer 3 - Alex Rivera -->
+                <div class="trainer-card group" data-specialization="recovery mobility">
+                    <div class="card hover:shadow-achievement transition-all duration-600 hover:-translate-y-2">
+                        <!-- Video Thumbnail -->
+                        <div class="relative mb-6 overflow-hidden rounded-lg">
+                            <img src="https://images.pixabay.com/photos/2016/11/29/20/22/girl-1871104_1280.jpg" alt="Alex Rivera" class="w-full h-64 object-cover transition-transform duration-600 group-hover:scale-110" onerror="this.src='https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                            <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                                <button class="bg-white rounded-full p-4 hover:scale-110 transition-transform" onclick="playTrainerVideo('alex')">
+                                    <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                            <!-- Success Rate Badge -->
+                            <div class="absolute top-4 right-4 bg-secondary text-white px-3 py-1 rounded-full text-sm font-semibold">
+                                97% Success Rate
+                            </div>
+                            <!-- Availability Status -->
+                            <div class="absolute top-4 left-4 bg-success text-white px-3 py-1 rounded-full text-sm font-semibold flex items-center">
+                                <div class="w-2 h-2 bg-white rounded-full mr-2 animate-pulse"></div>
+                                Available Now
+                            </div>
+                        </div>
+
+                        <!-- Trainer Info -->
+                        <div class="mb-4">
+                            <h3 class="text-2xl font-bold mb-2">Alex Rivera</h3>
+                            <p class="text-secondary font-semibold mb-3">Yoga & Recovery Specialist</p>
+                            
+                            <!-- Specialization Badges -->
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-secondary-100 text-secondary px-3 py-1 rounded-full text-sm">🧘 Mobility</span>
+                                <span class="bg-error-100 text-error px-3 py-1 rounded-full text-sm">🏥 Recovery</span>
+                            </div>
+
+                            <!-- Certifications -->
+                            <div class="mb-4">
+                                <h4 class="font-semibold mb-2">Certifications</h4>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-secondary-100 text-secondary px-2 py-1 rounded text-xs">RYT-500</span>
+                                    <span class="bg-secondary-100 text-secondary px-2 py-1 rounded text-xs">Movement Specialist</span>
+                                    <span class="bg-secondary-100 text-secondary px-2 py-1 rounded text-xs">Injury Prevention</span>
+                                </div>
+                            </div>
+
+                            <!-- Stats -->
+                            <div class="grid grid-cols-2 gap-4 mb-4 text-center">
+                                <div>
+                                    <div class="text-2xl font-bold text-secondary">400+</div>
+                                    <div class="text-sm text-text-secondary">Transformations</div>
+                                </div>
+                                <div>
+                                    <div class="text-2xl font-bold text-error">10</div>
+                                    <div class="text-sm text-text-secondary">Years Experience</div>
+                                </div>
+                            </div>
+
+                            <!-- Rating -->
+                            <div class="flex items-center mb-4">
+                                <div class="flex text-warning mr-2">
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                </div>
+                                <span class="font-semibold">4.9</span>
+                                <span class="text-text-secondary ml-1">(86 reviews)</span>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="flex gap-3">
+                            <button class="btn-primary flex-1" onclick="bookTrainer('alex')">Book Session</button>
+                            <button class="btn-secondary px-4" onclick="viewProfile('alex')">View Profile</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trainer 4 - Sarah Johnson -->
+                <div class="trainer-card group" data-specialization="strength competition">
+                    <div class="card hover:shadow-achievement transition-all duration-600 hover:-translate-y-2">
+                        <!-- Video Thumbnail -->
+                        <div class="relative mb-6 overflow-hidden rounded-lg">
+                            <img src="https://images.unsplash.com/photo-1594736797933-d0401ba2fe65?q=80&w=2940&auto=format&fit=crop" alt="Sarah Johnson" class="w-full h-64 object-cover transition-transform duration-600 group-hover:scale-110" onerror="this.src='https://images.pexels.com/photos/3768916/pexels-photo-3768916.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                            <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                                <button class="bg-white rounded-full p-4 hover:scale-110 transition-transform" onclick="playTrainerVideo('sarah')">
+                                    <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                            <!-- Success Rate Badge -->
+                            <div class="absolute top-4 right-4 bg-primary text-white px-3 py-1 rounded-full text-sm font-semibold">
+                                96% Success Rate
+                            </div>
+                            <!-- Availability Status -->
+                            <div class="absolute top-4 left-4 bg-error text-white px-3 py-1 rounded-full text-sm font-semibold flex items-center">
+                                <div class="w-2 h-2 bg-white rounded-full mr-2"></div>
+                                Fully Booked Today
+                            </div>
+                        </div>
+
+                        <!-- Trainer Info -->
+                        <div class="mb-4">
+                            <h3 class="text-2xl font-bold mb-2">Sarah Johnson</h3>
+                            <p class="text-primary font-semibold mb-3">Powerlifting & Competition Coach</p>
+                            
+                            <!-- Specialization Badges -->
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-primary-100 text-primary px-3 py-1 rounded-full text-sm">💪 Strength</span>
+                                <span class="bg-accent-100 text-accent px-3 py-1 rounded-full text-sm">🏆 Competition</span>
+                            </div>
+
+                            <!-- Certifications -->
+                            <div class="mb-4">
+                                <h4 class="font-semibold mb-2">Certifications</h4>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-secondary-100 text-secondary px-2 py-1 rounded text-xs">USAPL Coach</span>
+                                    <span class="bg-secondary-100 text-secondary px-2 py-1 rounded text-xs">NSCA-CSCS</span>
+                                    <span class="bg-secondary-100 text-secondary px-2 py-1 rounded text-xs">Powerlifting</span>
+                                </div>
+                            </div>
+
+                            <!-- Stats -->
+                            <div class="grid grid-cols-2 gap-4 mb-4 text-center">
+                                <div>
+                                    <div class="text-2xl font-bold text-primary">280+</div>
+                                    <div class="text-sm text-text-secondary">Transformations</div>
+                                </div>
+                                <div>
+                                    <div class="text-2xl font-bold text-accent">8</div>
+                                    <div class="text-sm text-text-secondary">Years Experience</div>
+                                </div>
+                            </div>
+
+                            <!-- Rating -->
+                            <div class="flex items-center mb-4">
+                                <div class="flex text-warning mr-2">
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                </div>
+                                <span class="font-semibold">4.8</span>
+                                <span class="text-text-secondary ml-1">(72 reviews)</span>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="flex gap-3">
+                            <button class="btn-primary flex-1" onclick="bookTrainer('sarah')">Book Session</button>
+                            <button class="btn-secondary px-4" onclick="viewProfile('sarah')">View Profile</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trainer 5 - Mike Rodriguez -->
+                <div class="trainer-card group" data-specialization="nutrition lifestyle">
+                    <div class="card hover:shadow-achievement transition-all duration-600 hover:-translate-y-2">
+                        <!-- Video Thumbnail -->
+                        <div class="relative mb-6 overflow-hidden rounded-lg">
+                            <img src="https://images.pexels.com/photos/1552242/pexels-photo-1552242.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Mike Rodriguez" class="w-full h-64 object-cover transition-transform duration-600 group-hover:scale-110" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                            <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                                <button class="bg-white rounded-full p-4 hover:scale-110 transition-transform" onclick="playTrainerVideo('mike')">
+                                    <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                            <!-- Success Rate Badge -->
+                            <div class="absolute top-4 right-4 bg-accent text-white px-3 py-1 rounded-full text-sm font-semibold">
+                                94% Success Rate
+                            </div>
+                            <!-- Availability Status -->
+                            <div class="absolute top-4 left-4 bg-success text-white px-3 py-1 rounded-full text-sm font-semibold flex items-center">
+                                <div class="w-2 h-2 bg-white rounded-full mr-2 animate-pulse"></div>
+                                Available Tomorrow
+                            </div>
+                        </div>
+
+                        <!-- Trainer Info -->
+                        <div class="mb-4">
+                            <h3 class="text-2xl font-bold mb-2">Mike Rodriguez</h3>
+                            <p class="text-accent font-semibold mb-3">Functional Training & Lifestyle</p>
+                            
+                            <!-- Specialization Badges -->
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-accent-100 text-accent px-3 py-1 rounded-full text-sm">🥗 Nutrition</span>
+                                <span class="bg-success-100 text-success px-3 py-1 rounded-full text-sm">✨ Lifestyle</span>
+                            </div>
+
+                            <!-- Certifications -->
+                            <div class="mb-4">
+                                <h4 class="font-semibold mb-2">Certifications</h4>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-secondary-100 text-secondary px-2 py-1 rounded text-xs">ACSM-CPT</span>
+                                    <span class="bg-secondary-100 text-secondary px-2 py-1 rounded text-xs">Functional Movement</span>
+                                    <span class="bg-secondary-100 text-secondary px-2 py-1 rounded text-xs">Life Coach</span>
+                                </div>
+                            </div>
+
+                            <!-- Stats -->
+                            <div class="grid grid-cols-2 gap-4 mb-4 text-center">
+                                <div>
+                                    <div class="text-2xl font-bold text-accent">320+</div>
+                                    <div class="text-sm text-text-secondary">Transformations</div>
+                                </div>
+                                <div>
+                                    <div class="text-2xl font-bold text-success">9</div>
+                                    <div class="text-sm text-text-secondary">Years Experience</div>
+                                </div>
+                            </div>
+
+                            <!-- Rating -->
+                            <div class="flex items-center mb-4">
+                                <div class="flex text-warning mr-2">
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                </div>
+                                <span class="font-semibold">4.7</span>
+                                <span class="text-text-secondary ml-1">(65 reviews)</span>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="flex gap-3">
+                            <button class="btn-primary flex-1" onclick="bookTrainer('mike')">Book Session</button>
+                            <button class="btn-secondary px-4" onclick="viewProfile('mike')">View Profile</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trainer 6 - Emma Davis -->
+                <div class="trainer-card group" data-specialization="recovery mobility">
+                    <div class="card hover:shadow-achievement transition-all duration-600 hover:-translate-y-2">
+                        <!-- Video Thumbnail -->
+                        <div class="relative mb-6 overflow-hidden rounded-lg">
+                            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=2940&auto=format&fit=crop" alt="Emma Davis" class="w-full h-64 object-cover transition-transform duration-600 group-hover:scale-110" onerror="this.src='https://images.pixabay.com/photos/2016/11/29/20/22/girl-1871104_1280.jpg'; this.onerror=null;" />
+                            <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                                <button class="bg-white rounded-full p-4 hover:scale-110 transition-transform" onclick="playTrainerVideo('emma')">
+                                    <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                            <!-- Success Rate Badge -->
+                            <div class="absolute top-4 right-4 bg-secondary text-white px-3 py-1 rounded-full text-sm font-semibold">
+                                99% Success Rate
+                            </div>
+                            <!-- Availability Status -->
+                            <div class="absolute top-4 left-4 bg-success text-white px-3 py-1 rounded-full text-sm font-semibold flex items-center">
+                                <div class="w-2 h-2 bg-white rounded-full mr-2 animate-pulse"></div>
+                                Available Today
+                            </div>
+                        </div>
+
+                        <!-- Trainer Info -->
+                        <div class="mb-4">
+                            <h3 class="text-2xl font-bold mb-2">Emma Davis</h3>
+                            <p class="text-secondary font-semibold mb-3">Physical Therapy & Rehabilitation</p>
+                            
+                            <!-- Specialization Badges -->
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-secondary-100 text-secondary px-3 py-1 rounded-full text-sm">🧘 Mobility</span>
+                                <span class="bg-error-100 text-error px-3 py-1 rounded-full text-sm">🏥 Recovery</span>
+                            </div>
+
+                            <!-- Certifications -->
+                            <div class="mb-4">
+                                <h4 class="font-semibold mb-2">Certifications</h4>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-secondary-100 text-secondary px-2 py-1 rounded text-xs">DPT</span>
+                                    <span class="bg-secondary-100 text-secondary px-2 py-1 rounded text-xs">SFMA</span>
+                                    <span class="bg-secondary-100 text-secondary px-2 py-1 rounded text-xs">Corrective Exercise</span>
+                                </div>
+                            </div>
+
+                            <!-- Stats -->
+                            <div class="grid grid-cols-2 gap-4 mb-4 text-center">
+                                <div>
+                                    <div class="text-2xl font-bold text-secondary">450+</div>
+                                    <div class="text-sm text-text-secondary">Transformations</div>
+                                </div>
+                                <div>
+                                    <div class="text-2xl font-bold text-error">12</div>
+                                    <div class="text-sm text-text-secondary">Years Experience</div>
+                                </div>
+                            </div>
+
+                            <!-- Rating -->
+                            <div class="flex items-center mb-4">
+                                <div class="flex text-warning mr-2">
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                </div>
+                                <span class="font-semibold">5.0</span>
+                                <span class="text-text-secondary ml-1">(103 reviews)</span>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="flex gap-3">
+                            <button class="btn-primary flex-1" onclick="bookTrainer('emma')">Book Session</button>
+                            <button class="btn-secondary px-4" onclick="viewProfile('emma')">View Profile</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Member Testimonials -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-6">Success Stories</h2>
+                <p class="text-xl text-text-secondary">Real transformations from real members</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="card-achievement">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2940&auto=format&fit=crop" alt="Client" class="w-16 h-16 rounded-full object-cover mr-4" onerror="this.src='https://images.pexels.com/photos/1552242/pexels-photo-1552242.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        <div>
+                            <h4 class="font-bold text-lg">David Chen</h4>
+                            <p class="text-text-secondary">Trained with Marcus</p>
+                            <div class="flex text-warning mt-1">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-text-secondary mb-4">"Marcus helped me deadlift 400lbs! His technique coaching and progressive programming took me from 225lbs to 400lbs in 8 months. Incredible results!"</p>
+                    <div class="flex justify-between items-center">
+                        <div class="flex space-x-2">
+                            <span class="bg-primary-100 text-primary px-3 py-1 rounded-full text-sm">+175lbs PR</span>
+                            <span class="bg-success-100 text-success px-3 py-1 rounded-full text-sm">8 Months</span>
+                        </div>
+                        <button class="text-primary font-semibold hover:text-primary-700 transition-fast">View Progress</button>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="card-achievement">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.pexels.com/photos/3768916/pexels-photo-3768916.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Client" class="w-16 h-16 rounded-full object-cover mr-4" onerror="this.src='https://images.unsplash.com/photo-1494790108755-2616b612b786?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                        <div>
+                            <h4 class="font-bold text-lg">Lisa Martinez</h4>
+                            <p class="text-text-secondary">Trained with Jessica</p>
+                            <div class="flex text-warning mt-1">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-text-secondary mb-4">"Jessica's nutrition guidance changed my life! Lost 35lbs and gained so much energy. Her holistic approach to fitness is amazing. Highly recommend!"</p>
+                    <div class="flex justify-between items-center">
+                        <div class="flex space-x-2">
+                            <span class="bg-accent-100 text-accent px-3 py-1 rounded-full text-sm">-35lbs</span>
+                            <span class="bg-success-100 text-success px-3 py-1 rounded-full text-sm">6 Months</span>
+                        </div>
+                        <button class="text-primary font-semibold hover:text-primary-700 transition-fast">View Progress</button>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="card-achievement">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.pixabay.com/photos/2016/11/29/20/22/girl-1871104_1280.jpg" alt="Client" class="w-16 h-16 rounded-full object-cover mr-4" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                        <div>
+                            <h4 class="font-bold text-lg">Rachel Kim</h4>
+                            <p class="text-text-secondary">Trained with Alex</p>
+                            <div class="flex text-warning mt-1">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-text-secondary mb-4">"After my injury, Alex helped me recover completely. Her rehabilitation expertise is unmatched. I'm now stronger and more flexible than before!"</p>
+                    <div class="flex justify-between items-center">
+                        <div class="flex space-x-2">
+                            <span class="bg-secondary-100 text-secondary px-3 py-1 rounded-full text-sm">Full Recovery</span>
+                            <span class="bg-success-100 text-success px-3 py-1 rounded-full text-sm">4 Months</span>
+                        </div>
+                        <button class="text-primary font-semibold hover:text-primary-700 transition-fast">View Progress</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Calendar Widget -->
+    <section class="py-16 bg-background">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold mb-6">Book Your Session</h2>
+                <p class="text-xl text-text-secondary">Choose your trainer and preferred time slot</p>
+            </div>
+
+            <div class="card">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <!-- Calendar -->
+                    <div>
+                        <h3 class="text-2xl font-semibold mb-6">Select Date</h3>
+                        <div class="bg-surface border border-border rounded-lg p-6">
+                            <!-- Calendar Header -->
+                            <div class="flex justify-between items-center mb-6">
+                                <button class="p-2 hover:bg-secondary-100 rounded-lg transition-fast">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                                    </svg>
+                                </button>
+                                <h4 class="text-xl font-semibold">September 2025</h4>
+                                <button class="p-2 hover:bg-secondary-100 rounded-lg transition-fast">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                                    </svg>
+                                </button>
+                            </div>
+
+                            <!-- Calendar Grid -->
+                            <div class="grid grid-cols-7 gap-2 mb-4">
+                                <div class="text-center text-sm font-semibold text-text-secondary py-2">Sun</div>
+                                <div class="text-center text-sm font-semibold text-text-secondary py-2">Mon</div>
+                                <div class="text-center text-sm font-semibold text-text-secondary py-2">Tue</div>
+                                <div class="text-center text-sm font-semibold text-text-secondary py-2">Wed</div>
+                                <div class="text-center text-sm font-semibold text-text-secondary py-2">Thu</div>
+                                <div class="text-center text-sm font-semibold text-text-secondary py-2">Fri</div>
+                                <div class="text-center text-sm font-semibold text-text-secondary py-2">Sat</div>
+                            </div>
+
+                            <div class="grid grid-cols-7 gap-2">
+                                <!-- Calendar Days -->
+                                <button class="p-3 text-text-secondary hover:bg-secondary-100 rounded-lg transition-fast">1</button>
+                                <button class="p-3 text-text-secondary hover:bg-secondary-100 rounded-lg transition-fast">2</button>
+                                <button class="p-3 text-text-secondary hover:bg-secondary-100 rounded-lg transition-fast">3</button>
+                                <button class="p-3 text-text-secondary hover:bg-secondary-100 rounded-lg transition-fast">4</button>
+                                <button class="p-3 text-text-secondary hover:bg-secondary-100 rounded-lg transition-fast">5</button>
+                                <button class="p-3 text-text-secondary hover:bg-secondary-100 rounded-lg transition-fast">6</button>
+                                <button class="p-3 text-text-secondary hover:bg-secondary-100 rounded-lg transition-fast">7</button>
+                                <button class="p-3 bg-primary text-white rounded-lg font-semibold">8</button>
+                                <button class="p-3 text-text-secondary hover:bg-secondary-100 rounded-lg transition-fast">9</button>
+                                <button class="p-3 text-text-secondary hover:bg-secondary-100 rounded-lg transition-fast">10</button>
+                                <button class="p-3 text-text-secondary hover:bg-secondary-100 rounded-lg transition-fast">11</button>
+                                <button class="p-3 text-text-secondary hover:bg-secondary-100 rounded-lg transition-fast">12</button>
+                                <button class="p-3 text-text-secondary hover:bg-secondary-100 rounded-lg transition-fast">13</button>
+                                <button class="p-3 text-text-secondary hover:bg-secondary-100 rounded-lg transition-fast">14</button>
+                                <button class="p-3 text-text-secondary hover:bg-secondary-100 rounded-lg transition-fast">15</button>
+                                <button class="p-3 text-text-secondary hover:bg-secondary-100 rounded-lg transition-fast">16</button>
+                                <button class="p-3 text-text-secondary hover:bg-secondary-100 rounded-lg transition-fast">17</button>
+                                <button class="p-3 text-text-secondary hover:bg-secondary-100 rounded-lg transition-fast">18</button>
+                                <button class="p-3 text-text-secondary hover:bg-secondary-100 rounded-lg transition-fast">19</button>
+                                <button class="p-3 text-text-secondary hover:bg-secondary-100 rounded-lg transition-fast">20</button>
+                                <button class="p-3 text-text-secondary hover:bg-secondary-100 rounded-lg transition-fast">21</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Time Slots -->
+                    <div>
+                        <h3 class="text-2xl font-semibold mb-6">Available Times</h3>
+                        <div class="space-y-3">
+                            <button class="w-full p-4 border border-border rounded-lg hover:border-primary hover:bg-primary-50 transition-fast text-left">
+                                <div class="flex justify-between items-center">
+                                    <div>
+                                        <div class="font-semibold">9:00 AM - 10:00 AM</div>
+                                        <div class="text-sm text-text-secondary">Available with Marcus</div>
+                                    </div>
+                                    <div class="text-primary font-semibold">$80</div>
+                                </div>
+                            </button>
+                            <button class="w-full p-4 border border-border rounded-lg hover:border-primary hover:bg-primary-50 transition-fast text-left">
+                                <div class="flex justify-between items-center">
+                                    <div>
+                                        <div class="font-semibold">11:00 AM - 12:00 PM</div>
+                                        <div class="text-sm text-text-secondary">Available with Jessica</div>
+                                    </div>
+                                    <div class="text-primary font-semibold">$75</div>
+                                </div>
+                            </button>
+                            <button class="w-full p-4 border border-border rounded-lg hover:border-primary hover:bg-primary-50 transition-fast text-left">
+                                <div class="flex justify-between items-center">
+                                    <div>
+                                        <div class="font-semibold">2:00 PM - 3:00 PM</div>
+                                        <div class="text-sm text-text-secondary">Available with Alex</div>
+                                    </div>
+                                    <div class="text-primary font-semibold">$70</div>
+                                </div>
+                            </button>
+                            <button class="w-full p-4 border border-border rounded-lg hover:border-primary hover:bg-primary-50 transition-fast text-left">
+                                <div class="flex justify-between items-center">
+                                    <div>
+                                        <div class="font-semibold">4:00 PM - 5:00 PM</div>
+                                        <div class="text-sm text-text-secondary">Available with Emma</div>
+                                    </div>
+                                    <div class="text-primary font-semibold">$85</div>
+                                </div>
+                            </button>
+                        </div>
+
+                        <div class="mt-8">
+                            <button class="btn-primary w-full text-lg py-4">Confirm Booking</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-secondary text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Logo & Description -->
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center mb-6">
+                        <svg class="w-10 h-10 text-primary" viewBox="0 0 40 40" fill="currentColor">
+                            <path d="M20 4L36 12v16L20 36L4 28V12L20 4z"/>
+                            <path d="M20 8L8 14v12l12 8 12-8V14L20 8z" fill="white"/>
+                            <circle cx="20" cy="20" r="6" fill="currentColor"/>
+                        </svg>
+                        <span class="ml-3 text-2xl font-bold">FitForge Elite</span>
+                    </div>
+                    <p class="text-secondary-300 mb-6 max-w-md">
+                        Transform your limits. Unlock your potential. Join the elite community where ordinary becomes extraordinary.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-fast">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-fast">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-fast">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001.012.001z.017-.001z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="adaptive_homepage.html" class="text-secondary-300 hover:text-white transition-fast">Home</a></li>
+                        <li><a href="programs_universe.html" class="text-secondary-300 hover:text-white transition-fast">Programs</a></li>
+                        <li><a href="360_virtual_experience.html" class="text-secondary-300 hover:text-white transition-fast">Virtual Tour</a></li>
+                        <li><a href="challenge_arena.html" class="text-secondary-300 hover:text-white transition-fast">Challenges</a></li>
+                        <li><a href="member_dashboard.html" class="text-secondary-300 hover:text-white transition-fast">Dashboard</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Contact</h4>
+                    <ul class="space-y-3 text-secondary-300">
+                        <li>123 Fitness Street</li>
+                        <li>Elite City, EC 12345</li>
+                        <li>(555) 123-FORGE</li>
+                        <li>trainers@fitforgeelite.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-secondary-600 mt-12 pt-8 text-center text-secondary-300">
+                <p>&copy; 2025 FitForge Elite. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Trainer Video Modal -->
+    <div id="trainerVideoModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm">
+        <div class="flex items-center justify-center min-h-screen p-4">
+            <div class="bg-surface rounded-2xl p-8 max-w-4xl w-full">
+                <div class="flex justify-between items-center mb-6">
+                    <h3 class="text-2xl font-bold" id="modalTrainerName">Trainer Introduction</h3>
+                    <button onclick="closeTrainerVideo()" class="text-text-secondary hover:text-text-primary">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="aspect-video bg-secondary-100 rounded-lg mb-6 flex items-center justify-center">
+                    <p class="text-text-secondary">Trainer introduction video will play here</p>
+                </div>
+                <div class="flex justify-center space-x-4">
+                    <button class="btn-primary" onclick="bookTrainerFromModal()">Book Session</button>
+                    <button class="btn-secondary" onclick="viewTrainerProfile()">View Full Profile</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Trainer Comparison Modal -->
+    <div id="comparisonModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm">
+        <div class="flex items-center justify-center min-h-screen p-4">
+            <div class="bg-surface rounded-2xl p-8 max-w-6xl w-full max-h-[90vh] overflow-y-auto">
+                <div class="flex justify-between items-center mb-6">
+                    <h3 class="text-2xl font-bold">Compare Trainers</h3>
+                    <button onclick="closeComparison()" class="text-text-secondary hover:text-text-primary">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Comparison content will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Theme toggle functionality
+        document.getElementById('themeToggle').addEventListener('click', function() {
+            console.log('Theme toggle clicked');
+        });
+
+        // Quiz functionality
+        document.querySelectorAll('.quiz-option').forEach(option => {
+            option.addEventListener('click', function() {
+                // Remove active class from all options
+                document.querySelectorAll('.quiz-option').forEach(opt => {
+                    opt.classList.remove('border-primary', 'bg-primary-50');
+                    opt.classList.add('border-border');
+                });
+                
+                // Add active class to clicked option
+                this.classList.remove('border-border');
+                this.classList.add('border-primary', 'bg-primary-50');
+            });
+        });
+
+        function startQuiz() {
+            console.log('Starting full trainer matching quiz');
+            // Quiz logic would go here
+        }
+
+        // Filter functionality
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const filter = this.dataset.filter;
+                
+                // Update active filter button
+                document.querySelectorAll('.filter-btn').forEach(b => {
+                    b.classList.remove('active', 'bg-primary', 'text-white');
+                    b.classList.add('bg-surface', 'border', 'border-border');
+                });
+                this.classList.add('active', 'bg-primary', 'text-white');
+                this.classList.remove('bg-surface', 'border', 'border-border');
+                
+                // Filter trainer cards
+                const trainerCards = document.querySelectorAll('.trainer-card');
+                trainerCards.forEach(card => {
+                    if (filter === 'all' || card.dataset.specialization.includes(filter)) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Trainer video modal
+        let currentTrainer = '';
+
+        function playTrainerVideo(trainerId) {
+            currentTrainer = trainerId;
+            const modal = document.getElementById('trainerVideoModal');
+            const trainerName = document.getElementById('modalTrainerName');
+            
+            const trainerNames = {
+                'marcus': 'Marcus Thompson',
+                'jessica': 'Jessica Chen',
+                'alex': 'Alex Rivera',
+                'sarah': 'Sarah Johnson',
+                'mike': 'Mike Rodriguez',
+                'emma': 'Emma Davis'
+            };
+            
+            trainerName.textContent = trainerNames[trainerId] + ' - Introduction Video';
+            modal.classList.remove('hidden');
+        }
+
+        function closeTrainerVideo() {
+            document.getElementById('trainerVideoModal').classList.add('hidden');
+        }
+
+        function bookTrainerFromModal() {
+            bookTrainer(currentTrainer);
+            closeTrainerVideo();
+        }
+
+        function viewTrainerProfile() {
+            viewProfile(currentTrainer);
+            closeTrainerVideo();
+        }
+
+        // Booking functionality
+        function bookTrainer(trainerId) {
+            console.log('Booking session with trainer:', trainerId);
+            // Booking logic would go here
+        }
+
+        function viewProfile(trainerId) {
+            console.log('Viewing profile for trainer:', trainerId);
+            // Profile viewing logic would go here
+        }
+
+        // Comparison functionality
+        function openComparison() {
+            document.getElementById('comparisonModal').classList.remove('hidden');
+        }
+
+        function closeComparison() {
+            document.getElementById('comparisonModal').classList.add('hidden');
+        }
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Trainer Academy page loaded');
+        });
+    </script>
+</body>
+</html>

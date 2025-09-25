@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Challenge Arena - FitForge Elite</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+</head>
+<body class="bg-background text-text-primary">
+    <!-- Navigation Header -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-subtle border-b border-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <svg class="w-10 h-10 text-primary" viewBox="0 0 40 40" fill="currentColor">
+                        <path d="M20 4L36 12v16L20 36L4 28V12L20 4z"/>
+                        <path d="M20 8L8 14v12l12 8 12-8V14L20 8z" fill="white"/>
+                        <circle cx="20" cy="20" r="6" fill="currentColor"/>
+                    </svg>
+                    <span class="ml-3 text-xl font-bold text-gradient-primary">FitForge Elite</span>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="adaptive_homepage.html" class="text-text-secondary hover:text-primary transition-fast">Home</a>
+                    <a href="programs_universe.html" class="text-text-secondary hover:text-primary transition-fast">Programs</a>
+                    <a href="trainer_academy.html" class="text-text-secondary hover:text-primary transition-fast">Trainers</a>
+                    <a href="360_virtual_experience.html" class="text-text-secondary hover:text-primary transition-fast">Virtual Tour</a>
+                    <a href="challenge_arena.html" class="text-primary font-semibold">Challenges</a>
+                    <a href="member_dashboard.html" class="text-text-secondary hover:text-primary transition-fast">Dashboard</a>
+                </div>
+
+                <!-- Theme Toggle & CTA -->
+                <div class="flex items-center space-x-4">
+                    <button id="themeToggle" class="p-2 rounded-lg bg-secondary-100 hover:bg-secondary-200 transition-fast">
+                        <svg class="w-5 h-5 text-secondary-700" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M10 2L13.09 8.26L20 9L14 14.74L15.18 21.02L10 17.77L4.82 21.02L6 14.74L0 9L6.91 8.26L10 2Z"/>
+                        </svg>
+                    </button>
+                    <button class="btn-primary">Join Challenge</button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden p-2" id="mobileMenuBtn">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="md:hidden hidden bg-surface border-t border-border">
+            <div class="px-4 py-2 space-y-2">
+                <a href="adaptive_homepage.html" class="block py-2 text-text-secondary">Home</a>
+                <a href="programs_universe.html" class="block py-2 text-text-secondary">Programs</a>
+                <a href="trainer_academy.html" class="block py-2 text-text-secondary">Trainers</a>
+                <a href="360_virtual_experience.html" class="block py-2 text-text-secondary">Virtual Tour</a>
+                <a href="challenge_arena.html" class="block py-2 text-primary font-semibold">Challenges</a>
+                <a href="member_dashboard.html" class="block py-2 text-text-secondary">Dashboard</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 hero-pattern"></div>
+        
+        <!-- Animated Background Elements -->
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="absolute top-20 left-10 w-32 h-32 bg-primary/10 rounded-full animate-pulse-achievement"></div>
+            <div class="absolute bottom-20 right-10 w-24 h-24 bg-accent/10 rounded-full animate-pulse-achievement" style="animation-delay: 1s;"></div>
+            <div class="absolute top-1/2 left-1/4 w-16 h-16 bg-secondary/10 rounded-full animate-pulse-achievement" style="animation-delay: 2s;"></div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 text-center px-4 max-w-6xl mx-auto">
+            <div class="mb-8">
+                <div class="inline-flex items-center bg-primary/10 rounded-full px-6 py-3 mb-6">
+                    <svg class="w-6 h-6 text-primary mr-2" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                    </svg>
+                    <span class="text-primary font-semibold">Challenge Arena</span>
+                </div>
+            </div>
+            
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 animate-fade-in-up">
+                Compete. <span class="text-accent">Conquer.</span> <span class="text-primary">Celebrate.</span>
+            </h1>
+            <p class="text-xl md:text-2xl mb-12 text-text-secondary animate-fade-in-up" style="animation-delay: 0.2s;">
+                Join thousands of warriors in epic fitness battles. Unlock achievements, climb leaderboards, and forge your legend.
+            </p>
+
+            <!-- Quick Stats -->
+            <div class="grid grid-cols-3 gap-8 mb-12 animate-fade-in-up" style="animation-delay: 0.4s;">
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-primary mb-2" id="activeChallenges">47</div>
+                    <p class="text-text-secondary">Active Challenges</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-accent mb-2" id="totalParticipants">2,847</div>
+                    <p class="text-text-secondary">Warriors Competing</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-secondary mb-2" id="rewardsEarned">15,692</div>
+                    <p class="text-text-secondary">Rewards Earned</p>
+                </div>
+            </div>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center animate-fade-in-up" style="animation-delay: 0.6s;">
+                <button class="btn-primary text-lg px-8 py-4" onclick="scrollToSection('featured-challenges')">Join Featured Challenge</button>
+                <button class="btn-secondary text-lg px-8 py-4" onclick="scrollToSection('leaderboards')">View Leaderboards</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Challenges -->
+    <section id="featured-challenges" class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">Featured Challenges</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Epic battles await. Choose your challenge and begin your journey to greatness.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 30-Day Strength Surge -->
+                <div class="card-achievement group cursor-pointer hover:-translate-y-2 transition-all duration-600">
+                    <div class="relative mb-6">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=2940&auto=format&fit=crop" alt="Strength Challenge" class="w-full h-48 object-cover rounded-lg" onerror="this.src='https://images.pexels.com/photos/1552242/pexels-photo-1552242.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent rounded-lg"></div>
+                        <div class="absolute top-4 right-4 bg-primary text-white px-3 py-1 rounded-full text-sm font-semibold">
+                            Hot 🔥
+                        </div>
+                        <div class="absolute bottom-4 left-4 text-white">
+                            <div class="text-3xl mb-2">💪</div>
+                            <div class="text-sm opacity-90">847 Participants</div>
+                        </div>
+                    </div>
+                    
+                    <h3 class="text-2xl font-bold mb-3">30-Day Strength Surge</h3>
+                    <p class="text-text-secondary mb-4">Build raw power with progressive strength challenges. Track your PRs and compete for the ultimate strength crown.</p>
+                    
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-primary font-semibold">30 Days</span>
+                        <span class="text-accent font-semibold">Advanced</span>
+                    </div>
+                    
+                    <!-- Progress Bar -->
+                    <div class="mb-4">
+                        <div class="flex justify-between text-sm mb-2">
+                            <span class="text-text-secondary">Progress</span>
+                            <span class="text-primary font-semibold">Day 12/30</span>
+                        </div>
+                        <div class="w-full bg-secondary-100 rounded-full h-2">
+                            <div class="bg-primary h-2 rounded-full transition-all duration-600" style="width: 40%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-2">
+                            <span class="bg-primary-100 text-primary px-3 py-1 rounded-full text-sm">🏆 500 pts</span>
+                            <span class="bg-accent-100 text-accent px-3 py-1 rounded-full text-sm">🎁 Gear</span>
+                        </div>
+                        <button class="text-primary font-semibold hover:text-primary-700 transition-fast">Join Now</button>
+                    </div>
+                </div>
+
+                <!-- Cardio Crusher Week -->
+                <div class="card-achievement group cursor-pointer hover:-translate-y-2 transition-all duration-600">
+                    <div class="relative mb-6">
+                        <img src="https://images.pexels.com/photos/416778/pexels-photo-416778.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Cardio Challenge" class="w-full h-48 object-cover rounded-lg" onerror="this.src='https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent rounded-lg"></div>
+                        <div class="absolute top-4 right-4 bg-accent text-white px-3 py-1 rounded-full text-sm font-semibold">
+                            New ⚡
+                        </div>
+                        <div class="absolute bottom-4 left-4 text-white">
+                            <div class="text-3xl mb-2">🔥</div>
+                            <div class="text-sm opacity-90">623 Participants</div>
+                        </div>
+                    </div>
+                    
+                    <h3 class="text-2xl font-bold mb-3">Cardio Crusher Week</h3>
+                    <p class="text-text-secondary mb-4">Intense 7-day cardio blitz. Burn calories, boost endurance, and dominate the leaderboard.</p>
+                    
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-primary font-semibold">7 Days</span>
+                        <span class="text-accent font-semibold">Intermediate</span>
+                    </div>
+                    
+                    <!-- Progress Bar -->
+                    <div class="mb-4">
+                        <div class="flex justify-between text-sm mb-2">
+                            <span class="text-text-secondary">Progress</span>
+                            <span class="text-accent font-semibold">Day 3/7</span>
+                        </div>
+                        <div class="w-full bg-secondary-100 rounded-full h-2">
+                            <div class="bg-accent h-2 rounded-full transition-all duration-600" style="width: 43%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-2">
+                            <span class="bg-accent-100 text-accent px-3 py-1 rounded-full text-sm">🏆 300 pts</span>
+                            <span class="bg-success-100 text-success px-3 py-1 rounded-full text-sm">💎 Badge</span>
+                        </div>
+                        <button class="text-primary font-semibold hover:text-primary-700 transition-fast">Join Now</button>
+                    </div>
+                </div>
+
+                <!-- Team Transformation Battle -->
+                <div class="card-achievement group cursor-pointer hover:-translate-y-2 transition-all duration-600">
+                    <div class="relative mb-6">
+                        <img src="https://images.pixabay.com/photos/2017/08/07/14/02/people-2604149_1280.jpg" alt="Team Challenge" class="w-full h-48 object-cover rounded-lg" onerror="this.src='https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent rounded-lg"></div>
+                        <div class="absolute top-4 right-4 bg-secondary text-white px-3 py-1 rounded-full text-sm font-semibold">
+                            Team 👥
+                        </div>
+                        <div class="absolute bottom-4 left-4 text-white">
+                            <div class="text-3xl mb-2">⚔️</div>
+                            <div class="text-sm opacity-90">24 Teams</div>
+                        </div>
+                    </div>
+                    
+                    <h3 class="text-2xl font-bold mb-3">Team Transformation Battle</h3>
+                    <p class="text-text-secondary mb-4">Unite with warriors. Compete as teams in the ultimate 60-day transformation challenge.</p>
+                    
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-primary font-semibold">60 Days</span>
+                        <span class="text-secondary font-semibold">All Levels</span>
+                    </div>
+                    
+                    <!-- Progress Bar -->
+                    <div class="mb-4">
+                        <div class="flex justify-between text-sm mb-2">
+                            <span class="text-text-secondary">Progress</span>
+                            <span class="text-secondary font-semibold">Day 18/60</span>
+                        </div>
+                        <div class="w-full bg-secondary-100 rounded-full h-2">
+                            <div class="bg-secondary h-2 rounded-full transition-all duration-600" style="width: 30%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-2">
+                            <span class="bg-secondary-100 text-secondary px-3 py-1 rounded-full text-sm">🏆 1000 pts</span>
+                            <span class="bg-warning-100 text-warning px-3 py-1 rounded-full text-sm">🎖️ Trophy</span>
+                        </div>
+                        <button class="text-primary font-semibold hover:text-primary-700 transition-fast">Join Team</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <button class="btn-accent text-lg px-8 py-4">View All Challenges</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Leaderboards -->
+    <section id="leaderboards" class="py-20 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">Live Leaderboards</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Real-time rankings updated every minute. See where you stand among the elite.
+                </p>
+            </div>
+
+            <!-- Leaderboard Tabs -->
+            <div class="flex flex-wrap justify-center mb-12 gap-4">
+                <button class="leaderboard-tab active bg-primary text-white px-6 py-3 rounded-lg font-semibold transition-fast" data-tab="strength">
+                    💪 Strength Surge
+                </button>
+                <button class="leaderboard-tab bg-surface text-text-secondary px-6 py-3 rounded-lg font-semibold transition-fast hover:bg-secondary-100" data-tab="cardio">
+                    🔥 Cardio Crusher
+                </button>
+                <button class="leaderboard-tab bg-surface text-text-secondary px-6 py-3 rounded-lg font-semibold transition-fast hover:bg-secondary-100" data-tab="team">
+                    ⚔️ Team Battle
+                </button>
+            </div>
+
+            <!-- Strength Leaderboard -->
+            <div id="strength-leaderboard" class="leaderboard-content">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <!-- Top 3 Podium -->
+                    <div class="card">
+                        <h3 class="text-2xl font-bold mb-6 text-center">🏆 Champions Podium</h3>
+                        <div class="space-y-4">
+                            <!-- 1st Place -->
+                            <div class="flex items-center p-4 bg-gradient-to-r from-primary-50 to-accent-50 rounded-lg border-2 border-primary-200">
+                                <div class="relative">
+                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2940&auto=format&fit=crop" alt="Marcus Steel" class="w-16 h-16 rounded-full object-cover" onerror="this.src='https://images.pexels.com/photos/1552242/pexels-photo-1552242.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                                    <div class="absolute -top-2 -right-2 bg-primary text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold">
+                                        1
+                                    </div>
+                                </div>
+                                <div class="ml-4 flex-1">
+                                    <h4 class="font-bold text-lg">Marcus Steel</h4>
+                                    <p class="text-text-secondary">Iron Forge Champion</p>
+                                    <div class="flex items-center mt-2">
+                                        <span class="bg-primary text-white px-3 py-1 rounded-full text-sm font-semibold">2,847 pts</span>
+                                        <span class="ml-2 text-primary font-semibold">🔥 28 day streak</span>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <div class="text-2xl mb-2">👑</div>
+                                    <div class="text-primary font-bold">+127</div>
+                                </div>
+                            </div>
+
+                            <!-- 2nd Place -->
+                            <div class="flex items-center p-4 bg-gradient-to-r from-accent-50 to-secondary-50 rounded-lg border border-accent-200">
+                                <div class="relative">
+                                    <img src="https://images.pexels.com/photos/3768916/pexels-photo-3768916.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Sarah Phoenix" class="w-16 h-16 rounded-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1494790108755-2616b612b786?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                                    <div class="absolute -top-2 -right-2 bg-accent text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold">
+                                        2
+                                    </div>
+                                </div>
+                                <div class="ml-4 flex-1">
+                                    <h4 class="font-bold text-lg">Sarah Phoenix</h4>
+                                    <p class="text-text-secondary">Power Lifter Elite</p>
+                                    <div class="flex items-center mt-2">
+                                        <span class="bg-accent text-white px-3 py-1 rounded-full text-sm font-semibold">2,691 pts</span>
+                                        <span class="ml-2 text-accent font-semibold">⚡ 22 day streak</span>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <div class="text-2xl mb-2">🥈</div>
+                                    <div class="text-accent font-bold">+89</div>
+                                </div>
+                            </div>
+
+                            <!-- 3rd Place -->
+                            <div class="flex items-center p-4 bg-gradient-to-r from-secondary-50 to-primary-50 rounded-lg border border-secondary-200">
+                                <div class="relative">
+                                    <img src="https://images.pixabay.com/photos/2016/11/29/20/22/girl-1871104_1280.jpg" alt="Alex Thunder" class="w-16 h-16 rounded-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                                    <div class="absolute -top-2 -right-2 bg-secondary text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold">
+                                        3
+                                    </div>
+                                </div>
+                                <div class="ml-4 flex-1">
+                                    <h4 class="font-bold text-lg">Alex Thunder</h4>
+                                    <p class="text-text-secondary">Strength Warrior</p>
+                                    <div class="flex items-center mt-2">
+                                        <span class="bg-secondary text-white px-3 py-1 rounded-full text-sm font-semibold">2,534 pts</span>
+                                        <span class="ml-2 text-secondary font-semibold">💪 19 day streak</span>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <div class="text-2xl mb-2">🥉</div>
+                                    <div class="text-secondary font-bold">+76</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Full Rankings -->
+                    <div class="card">
+                        <h3 class="text-2xl font-bold mb-6 text-center">📊 Full Rankings</h3>
+                        <div class="space-y-3">
+                            <!-- Rankings 4-10 -->
+                            <div class="flex items-center justify-between p-3 hover:bg-secondary-50 rounded-lg transition-fast">
+                                <div class="flex items-center">
+                                    <span class="w-8 h-8 bg-secondary-100 rounded-full flex items-center justify-center text-sm font-bold mr-3">4</span>
+                                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=2940&auto=format&fit=crop" alt="Jake Storm" class="w-10 h-10 rounded-full object-cover mr-3" onerror="this.src='https://images.pexels.com/photos/1552242/pexels-photo-1552242.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                                    <div>
+                                        <h5 class="font-semibold">Jake Storm</h5>
+                                        <p class="text-sm text-text-secondary">2,387 pts</p>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <span class="text-primary font-semibold">+45</span>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center justify-between p-3 hover:bg-secondary-50 rounded-lg transition-fast">
+                                <div class="flex items-center">
+                                    <span class="w-8 h-8 bg-secondary-100 rounded-full flex items-center justify-center text-sm font-bold mr-3">5</span>
+                                    <img src="https://images.pexels.com/photos/3768916/pexels-photo-3768916.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Emma Blaze" class="w-10 h-10 rounded-full object-cover mr-3" onerror="this.src='https://images.unsplash.com/photo-1494790108755-2616b612b786?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                                    <div>
+                                        <h5 class="font-semibold">Emma Blaze</h5>
+                                        <p class="text-sm text-text-secondary">2,298 pts</p>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <span class="text-accent font-semibold">+38</span>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center justify-between p-3 hover:bg-secondary-50 rounded-lg transition-fast">
+                                <div class="flex items-center">
+                                    <span class="w-8 h-8 bg-secondary-100 rounded-full flex items-center justify-center text-sm font-bold mr-3">6</span>
+                                    <img src="https://images.pixabay.com/photos/2016/11/29/20/22/girl-1871104_1280.jpg" alt="Ryan Titan" class="w-10 h-10 rounded-full object-cover mr-3" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                                    <div>
+                                        <h5 class="font-semibold">Ryan Titan</h5>
+                                        <p class="text-sm text-text-secondary">2,156 pts</p>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <span class="text-secondary font-semibold">+29</span>
+                                </div>
+                            </div>
+
+                            <!-- Your Rank -->
+                            <div class="flex items-center justify-between p-3 bg-primary-50 border-2 border-primary-200 rounded-lg">
+                                <div class="flex items-center">
+                                    <span class="w-8 h-8 bg-primary text-white rounded-full flex items-center justify-center text-sm font-bold mr-3">12</span>
+                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2940&auto=format&fit=crop" alt="You" class="w-10 h-10 rounded-full object-cover mr-3" onerror="this.src='https://images.pexels.com/photos/1552242/pexels-photo-1552242.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                                    <div>
+                                        <h5 class="font-semibold text-primary">You (Jordan Forge)</h5>
+                                        <p class="text-sm text-primary">1,847 pts</p>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <span class="text-primary font-semibold">+23</span>
+                                    <p class="text-xs text-primary">↑ 3 positions</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievement Showcase -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">Achievement Gallery</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Unlock exclusive badges, earn points, and claim your rewards. Every achievement tells a story of dedication.
+                </p>
+            </div>
+
+            <!-- Achievement Categories -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+                <!-- Strength Achievements -->
+                <div class="card text-center hover:shadow-achievement transition-all duration-600">
+                    <div class="text-6xl mb-4">💪</div>
+                    <h3 class="text-xl font-bold mb-3">Strength Master</h3>
+                    <p class="text-text-secondary mb-4">Complete 100 strength workouts</p>
+                    <div class="flex justify-center mb-4">
+                        <div class="w-full bg-secondary-100 rounded-full h-2">
+                            <div class="bg-primary h-2 rounded-full transition-all duration-600" style="width: 73%"></div>
+                        </div>
+                    </div>
+                    <div class="flex justify-between text-sm">
+                        <span class="text-text-secondary">73/100</span>
+                        <span class="text-primary font-semibold">500 pts</span>
+                    </div>
+                </div>
+
+                <!-- Cardio Achievements -->
+                <div class="card text-center hover:shadow-achievement transition-all duration-600">
+                    <div class="text-6xl mb-4">🔥</div>
+                    <h3 class="text-xl font-bold mb-3">Cardio Crusher</h3>
+                    <p class="text-text-secondary mb-4">Burn 50,000 calories total</p>
+                    <div class="flex justify-center mb-4">
+                        <div class="w-full bg-secondary-100 rounded-full h-2">
+                            <div class="bg-accent h-2 rounded-full transition-all duration-600" style="width: 86%"></div>
+                        </div>
+                    </div>
+                    <div class="flex justify-between text-sm">
+                        <span class="text-text-secondary">43,200/50,000</span>
+                        <span class="text-accent font-semibold">750 pts</span>
+                    </div>
+                </div>
+
+                <!-- Streak Achievements -->
+                <div class="card text-center hover:shadow-achievement transition-all duration-600 achievement-glow">
+                    <div class="text-6xl mb-4">⚡</div>
+                    <h3 class="text-xl font-bold mb-3 text-primary">Streak Legend</h3>
+                    <p class="text-text-secondary mb-4">30-day workout streak</p>
+                    <div class="flex justify-center mb-4">
+                        <div class="w-full bg-secondary-100 rounded-full h-2">
+                            <div class="bg-primary h-2 rounded-full transition-all duration-600" style="width: 100%"></div>
+                        </div>
+                    </div>
+                    <div class="flex justify-between text-sm">
+                        <span class="text-primary font-semibold">UNLOCKED! 🎉</span>
+                        <span class="text-primary font-semibold">1000 pts</span>
+                    </div>
+                </div>
+
+                <!-- Social Achievements -->
+                <div class="card text-center hover:shadow-achievement transition-all duration-600">
+                    <div class="text-6xl mb-4">👥</div>
+                    <h3 class="text-xl font-bold mb-3">Team Player</h3>
+                    <p class="text-text-secondary mb-4">Complete 10 team challenges</p>
+                    <div class="flex justify-center mb-4">
+                        <div class="w-full bg-secondary-100 rounded-full h-2">
+                            <div class="bg-secondary h-2 rounded-full transition-all duration-600" style="width: 40%"></div>
+                        </div>
+                    </div>
+                    <div class="flex justify-between text-sm">
+                        <span class="text-text-secondary">4/10</span>
+                        <span class="text-secondary font-semibold">300 pts</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Achievements -->
+            <div class="card">
+                <h3 class="text-2xl font-bold mb-6 text-center">🎉 Recent Achievements</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="flex items-center p-4 bg-primary-50 rounded-lg">
+                        <div class="text-3xl mr-4">🏆</div>
+                        <div>
+                            <h4 class="font-semibold">Marcus Steel</h4>
+                            <p class="text-sm text-text-secondary">Unlocked "Iron Will" badge</p>
+                            <p class="text-xs text-primary">2 hours ago</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center p-4 bg-accent-50 rounded-lg">
+                        <div class="text-3xl mr-4">🔥</div>
+                        <div>
+                            <h4 class="font-semibold">Sarah Phoenix</h4>
+                            <p class="text-sm text-text-secondary">Completed "Cardio Crusher Week"</p>
+                            <p class="text-xs text-accent">4 hours ago</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center p-4 bg-secondary-50 rounded-lg">
+                        <div class="text-3xl mr-4">⚡</div>
+                        <div>
+                            <h4 class="font-semibold">Team Alpha</h4>
+                            <p class="text-sm text-text-secondary">Won "Weekly Team Challenge"</p>
+                            <p class="text-xs text-secondary">6 hours ago</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Wall -->
+    <section class="py-20 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">Community Wall</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Share your victories, motivate others, and celebrate the journey together.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Community Post 1 -->
+                <div class="card-achievement animate-scale-in">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2940&auto=format&fit=crop" alt="Marcus Steel" class="w-12 h-12 rounded-full object-cover mr-4" onerror="this.src='https://images.pexels.com/photos/1552242/pexels-photo-1552242.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        <div>
+                            <h4 class="font-semibold">Marcus Steel</h4>
+                            <p class="text-sm text-text-secondary">1 hour ago</p>
+                        </div>
+                    </div>
+                    <p class="text-text-secondary mb-4">"Just crushed my deadlift PR! 405lbs and feeling unstoppable! 💪 The 30-Day Strength Surge is no joke - already seeing incredible gains! Who's ready to join me at the top? 🔥"</p>
+                    <div class="flex items-center justify-between">
+                        <div class="flex space-x-2">
+                            <span class="bg-primary-100 text-primary px-3 py-1 rounded-full text-sm">💪 New PR</span>
+                            <span class="bg-accent-100 text-accent px-3 py-1 rounded-full text-sm">🏆 405lbs</span>
+                        </div>
+                        <div class="flex items-center space-x-2 text-text-secondary">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2 10.5a1.5 1.5 0 113 0v6a1.5 1.5 0 01-3 0v-6zM6 10.333v5.43a2 2 0 001.106 1.79l.05.025A4 4 0 008.943 18h5.416a2 2 0 001.962-1.608l1.2-6A2 2 0 0015.56 8H12V4a2 2 0 00-2-2 1 1 0 00-1 1v.667a4 4 0 01-.8 2.4L6.8 7.933a4 4 0 00-.8 2.4z"/>
+                            </svg>
+                            <span>47</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Community Post 2 -->
+                <div class="card-achievement animate-scale-in" style="animation-delay: 0.2s;">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.pexels.com/photos/3768916/pexels-photo-3768916.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Sarah Phoenix" class="w-12 h-12 rounded-full object-cover mr-4" onerror="this.src='https://images.unsplash.com/photo-1494790108755-2616b612b786?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                        <div>
+                            <h4 class="font-semibold">Sarah Phoenix</h4>
+                            <p class="text-sm text-text-secondary">3 hours ago</p>
+                        </div>
+                    </div>
+                    <p class="text-text-secondary mb-4">"Team Alpha just dominated the weekly challenge! 🎉 Shoutout to my amazing teammates - we burned over 15,000 calories together! This is what community looks like! 🔥💪"</p>
+                    <div class="flex items-center justify-between">
+                        <div class="flex space-x-2">
+                            <span class="bg-secondary-100 text-secondary px-3 py-1 rounded-full text-sm">👥 Team Win</span>
+                            <span class="bg-success-100 text-success px-3 py-1 rounded-full text-sm">🔥 15K cals</span>
+                        </div>
+                        <div class="flex items-center space-x-2 text-text-secondary">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2 10.5a1.5 1.5 0 113 0v6a1.5 1.5 0 01-3 0v-6zM6 10.333v5.43a2 2 0 001.106 1.79l.05.025A4 4 0 008.943 18h5.416a2 2 0 001.962-1.608l1.2-6A2 2 0 0015.56 8H12V4a2 2 0 00-2-2 1 1 0 00-1 1v.667a4 4 0 01-.8 2.4L6.8 7.933a4 4 0 00-.8 2.4z"/>
+                            </svg>
+                            <span>32</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Community Post 3 -->
+                <div class="card-achievement animate-scale-in" style="animation-delay: 0.4s;">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.pixabay.com/photos/2016/11/29/20/22/girl-1871104_1280.jpg" alt="Alex Thunder" class="w-12 h-12 rounded-full object-cover mr-4" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                        <div>
+                            <h4 class="font-semibold">Alex Thunder</h4>
+                            <p class="text-sm text-text-secondary">5 hours ago</p>
+                        </div>
+                    </div>
+                    <p class="text-text-secondary mb-4">"30-day streak UNLOCKED! 🎯⚡ From struggling to complete one workout to crushing daily challenges - this community has transformed my life! Thank you FitForge family! 🙏"</p>
+                    <div class="flex items-center justify-between">
+                        <div class="flex space-x-2">
+                            <span class="bg-warning-100 text-warning px-3 py-1 rounded-full text-sm">⚡ 30 Days</span>
+                            <span class="bg-primary-100 text-primary px-3 py-1 rounded-full text-sm">🎯 Streak</span>
+                        </div>
+                        <div class="flex items-center space-x-2 text-text-secondary">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2 10.5a1.5 1.5 0 113 0v6a1.5 1.5 0 01-3 0v-6zM6 10.333v5.43a2 2 0 001.106 1.79l.05.025A4 4 0 008.943 18h5.416a2 2 0 001.962-1.608l1.2-6A2 2 0 0015.56 8H12V4a2 2 0 00-2-2 1 1 0 00-1 1v.667a4 4 0 01-.8 2.4L6.8 7.933a4 4 0 00-.8 2.4z"/>
+                            </svg>
+                            <span>28</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <button class="btn-primary text-lg px-8 py-4">Share Your Victory</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-secondary text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Logo & Description -->
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center mb-6">
+                        <svg class="w-10 h-10 text-primary" viewBox="0 0 40 40" fill="currentColor">
+                            <path d="M20 4L36 12v16L20 36L4 28V12L20 4z"/>
+                            <path d="M20 8L8 14v12l12 8 12-8V14L20 8z" fill="white"/>
+                            <circle cx="20" cy="20" r="6" fill="currentColor"/>
+                        </svg>
+                        <span class="ml-3 text-2xl font-bold">FitForge Elite</span>
+                    </div>
+                    <p class="text-secondary-300 mb-6 max-w-md">
+                        Transform your limits. Unlock your potential. Join the elite community where ordinary becomes extraordinary.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-fast">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-fast">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-secondary-300 hover:text-white transition-fast">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001.012.001z.017-.001z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="programs_universe.html" class="text-secondary-300 hover:text-white transition-fast">Programs</a></li>
+                        <li><a href="trainer_academy.html" class="text-secondary-300 hover:text-white transition-fast">Trainers</a></li>
+                        <li><a href="360_virtual_experience.html" class="text-secondary-300 hover:text-white transition-fast">Virtual Tour</a></li>
+                        <li><a href="challenge_arena.html" class="text-secondary-300 hover:text-white transition-fast">Challenges</a></li>
+                        <li><a href="member_dashboard.html" class="text-secondary-300 hover:text-white transition-fast">Dashboard</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Contact</h4>
+                    <ul class="space-y-3 text-secondary-300">
+                        <li>123 Fitness Street</li>
+                        <li>Elite City, EC 12345</li>
+                        <li>(555) 123-FORGE</li>
+                        <li>info@fitforgeelite.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-secondary-600 mt-12 pt-8 text-center text-secondary-300">
+                <p>&copy; 2025 FitForge Elite. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Theme toggle functionality
+        document.getElementById('themeToggle').addEventListener('click', function() {
+            console.log('Theme toggle clicked');
+        });
+
+        // Smooth scrolling to sections
+        function scrollToSection(sectionId) {
+            document.getElementById(sectionId).scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+
+        // Leaderboard tab switching
+        document.querySelectorAll('.leaderboard-tab').forEach(tab => {
+            tab.addEventListener('click', function() {
+                // Remove active class from all tabs
+                document.querySelectorAll('.leaderboard-tab').forEach(t => {
+                    t.classList.remove('active', 'bg-primary', 'text-white');
+                    t.classList.add('bg-surface', 'text-text-secondary');
+                });
+                
+                // Add active class to clicked tab
+                this.classList.add('active', 'bg-primary', 'text-white');
+                this.classList.remove('bg-surface', 'text-text-secondary');
+                
+                // Here you would typically load different leaderboard data
+                console.log('Switched to tab:', this.dataset.tab);
+            });
+        });
+
+        // Animated counters
+        function animateCounters() {
+            const counters = [
+                { element: document.getElementById('activeChallenges'), target: 47, current: 0 },
+                { element: document.getElementById('totalParticipants'), target: 2847, current: 0 },
+                { element: document.getElementById('rewardsEarned'), target: 15692, current: 0 }
+            ];
+
+            counters.forEach(counter => {
+                const increment = counter.target / 100;
+                const timer = setInterval(() => {
+                    counter.current += increment;
+                    if (counter.current >= counter.target) {
+                        counter.current = counter.target;
+                        clearInterval(timer);
+                    }
+                    counter.element.textContent = Math.floor(counter.current).toLocaleString();
+                }, 20);
+            });
+        }
+
+        // Live updates simulation
+        function simulateLiveUpdates() {
+            setInterval(() => {
+                // Simulate participant count changes
+                const participantsEl = document.getElementById('totalParticipants');
+                let current = parseInt(participantsEl.textContent.replace(',', ''));
+                current += Math.floor(Math.random() * 5) + 1;
+                participantsEl.textContent = current.toLocaleString();
+            }, 10000);
+        }
+
+        // Initialize animations on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            animateCounters();
+            simulateLiveUpdates();
+        });
+
+        // Challenge participation
+        document.querySelectorAll('.card-achievement').forEach(card => {
+            card.addEventListener('click', function() {
+                console.log('Challenge clicked');
+                // Add participation logic here
+            });
+        });
+    </script>
+</body>
+</html>
